@@ -1,0 +1,7 @@
+{
+  "name": "my-static-site3",
+  "compatibility_date": "2026-12-10",
+  "assets": {
+    "directory": "."
+  }
+}
